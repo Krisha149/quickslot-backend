@@ -1,0 +1,17 @@
+{
+  "name": "quickslot-backend",
+  "version": "1.0.0",
+  "description": "Concurrency-safe sports booking engine using SQLite",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "npm run start"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7",
+    "uuid": "^9.0.1"
+  }
+}
